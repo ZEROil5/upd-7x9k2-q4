@@ -1,6 +1,6 @@
 {
-  "build": 2,
-  "version": "2026.12.17-final2",
-  "apk": "https://files.catbox.moe/6y6429.apk",
-  "notes": "شريط تحديث متناسق + صفحات مدمجة + إصلاحات المقاس"
+  "build": 3,
+  "version": "2026.12.17-test3",
+  "apk": "https://files.catbox.moe/rgr2dd.apk",
+  "notes": "اختبار التحديث التلقائي"
 }
